@@ -1,0 +1,7 @@
+indigo_version: 2026.1
+source_index: https://docs.indigodomo.com/llms.txt
+source_full: https://docs.indigodomo.com/llms-full.txt
+fetched_utc: 2026-12-07T12:45:11Z
+sha256_full: 69402996ece50b1403e4b13d925f6e3e99af4f5b958de24bf642a1560b1de811
+pages: 141
+generated_by: tools/refresh_canonical.py
